@@ -15,3 +15,25 @@ knitr::opts_chunk$set(echo = TRUE)
 data<- read.csv("region_z.csv")
 ```
 
+```{r}
+data$Mental<-as.factor(data$Mental)
+data$Belief<-as.factor(data$Belief)
+data$Physical<-as.factor(data$Physical)
+
+str(data)
+```
+
+
+```{r}
+data.Z<-data.frame(data$Mental, data$Physical, data$Belief)
+str(data.Z)
+```
+
+```{r}
+binomial<-glm(data.Belief~data.Mental + data.Physical, data=data.Z, family = binomial)
+binomial
+```
+
+
+We ran out of time - what we wanted to do was subset Y for Mental and Physical
+into one variable and regress this on Belief (Y/N) for Q1
