@@ -37,3 +37,6 @@ binomial
 
 We ran out of time - what we wanted to do was subset Y for Mental and Physical
 into one variable and regress this on Belief (Y/N) for Q1
+
+We also ran out of time to combine the datasets
+
