@@ -56,3 +56,6 @@ src/*.dll
 
 #ignore csv files: 
 .csv 
+
+#ignore xl files
+.xlsx
