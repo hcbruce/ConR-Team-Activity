@@ -11,10 +11,12 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## R Markdown!
 
+Loaded data for region z
 ```{r}
 data<- read.csv("region_z.csv")
 ```
 
+Changed to factors
 ```{r}
 data$Mental<-as.factor(data$Mental)
 data$Belief<-as.factor(data$Belief)
@@ -23,7 +25,7 @@ data$Physical<-as.factor(data$Physical)
 str(data)
 ```
 
-
+Binomial regression for Q1
 ```{r}
 data.Z<-data.frame(data$Mental, data$Physical, data$Belief)
 str(data.Z)
